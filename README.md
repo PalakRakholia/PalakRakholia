@@ -1,8 +1,8 @@
 # Palak Rakholia
 
-I’m a dedicated Software Engineer with 5+ years of experience in the IT industry, passionate about building scalable and reliable software solutions. I take ownership of my work, approach challenges with a problem-solving mindset, and adapt quickly to changing requirements and new technologies. 
+I am a dedicated Software Engineer with 5+ years of experience in the IT industry, passionate about building scalable and reliable software solutions. I take ownership of my work, approach challenges with a problem-solving mindset and adapt quickly to changing requirements and new technologies. 
 
-I enjoy combining analytical thinking with creativity, collaborating with teams, and continuously learning to deliver meaningful solutions.
+I enjoy combining analytical thinking with creativity, collaborating with teams and continuously learning to deliver meaningful solutions.
 
 - 📍 **Location:** Copenhagen, Denmark
 - 🌱 **Currently learning:** Backend Development and Cloud Fundamentals
@@ -71,7 +71,7 @@ I enjoy combining analytical thinking with creativity, collaborating with teams,
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with fellow developers, learning from others, and discussing technology.
+I enjoy connecting with fellow developers, sharing ideas, and learning about new technologies.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-0A66C2?style=for-the-badge)](https://palakrakholia.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/palak-rakholia-918661141)
